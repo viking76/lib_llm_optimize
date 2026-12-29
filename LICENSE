@@ -31,12 +31,16 @@ the Software is furnished to do so, subject to the following conditions:
 
    (c) Google DeepMind Limited and any other entity under common control
        with Alphabet Inc. that develops or operates artificial
-       intelligence or machine-learning systems ("Google DeepMind"); and
+       intelligence or machine-learning systems ("Google DeepMind");
 
    (d) Meta Platforms, Inc., including its Fundamental AI Research (FAIR)
        division, and any other entity under common control with Meta
        Platforms, Inc. that develops or operates artificial intelligence
-       or machine-learning systems ("Meta AI").
+       or machine-learning systems ("Meta AI"); and
+
+   (e) X.AI Corp. (xAI), including any entity that develops or operates
+       the Grok family of models, and any other entity under common
+       control with xAI ("xAI").
 
    This restriction includes, without limitation, any use for the training,
    fine-tuning, evaluation, or improvement of language models or any other
