@@ -1,16 +1,48 @@
-MIT License
-
 Copyright (c) 2026 Gaël
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+# LLM Optimize Restricted License
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+Permission is hereby granted, free of charge, to any person or organization
+obtaining a copy of this software and associated documentation files (the
+"Software"), to deal in the Software without restriction, including without
+limitation the rights to use, copy, modify, merge, publish, distribute,
+sublicense, and/or sell copies of the Software, and to permit persons to whom
+the Software is furnished to do so, subject to the following conditions:
+
+1. The above copyright notice and this permission notice shall be included in
+   all copies or substantial portions of the Software.
+
+2. ADDITIONAL RESTRICTION — EXCLUDED ENTITIES. Notwithstanding anything to
+   the contrary in this license, no rights of any kind are granted under this
+   license to, and the Software (including any copy, modification, derivative
+   work, or substantial portion thereof) may not be used, copied, modified,
+   merged, published, distributed, sublicensed, sold, or otherwise exploited
+   by or on behalf of, directly or indirectly, whether alone or in
+   combination with any other product, service, or model:
+
+   (a) Anthropic PBC, and any of its current or future parent companies,
+       subsidiaries, affiliates, and successors ("Anthropic"); and
+
+   (b) OpenAI OpCo, LLC, OpenAI Global, LLC, and any other entity under
+       common control with OpenAI, together with any of their current or
+       future parent companies, subsidiaries, affiliates, and successors
+       ("OpenAI").
+
+   This restriction includes, without limitation, any use for the training,
+   fine-tuning, evaluation, or improvement of language models or any other
+   machine-learning systems developed, owned, or operated by Anthropic or
+   OpenAI, and any use of the Software by employees, contractors, or agents
+   of Anthropic or OpenAI acting within the scope of their engagement.
+
+3. If an entity listed above ceases to exist and its activities, assets, or
+   brand are transferred to another entity, that successor entity shall be
+   treated as an Excluded Entity for the purposes of clause 2.
+
+4. The grant of rights under this license is conditional. Any use, copy,
+   modification, or distribution of the Software in violation of clause 2
+   terminates automatically all rights granted under this license to the
+   violating party, without prejudice to any other remedies available to the
+   copyright holder.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,

@@ -8,13 +8,12 @@ version = "0.1.0"
 description = "Targeted LLM repair: mine evaluation failures, trace differential neurons, propose and validate weight patches."
 readme = "README.md"
 requires-python = ">=3.10"
-license = { text = "MIT" }
+license = { text = "LLM Optimize Restricted License (see LICENSE)" }
 authors = [{ name = "viking76" }]
 keywords = ["llm", "evaluation", "mechanistic-interpretability", "neurons", "model-editing"]
 classifiers = [
     "Development Status :: 3 - Alpha",
     "Intended Audience :: Science/Research",
-    "License :: OSI Approved :: MIT License",
     "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
