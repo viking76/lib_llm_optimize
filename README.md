@@ -217,8 +217,8 @@ nombre max de patchs sont configurables dans `WeightEditor` et `Validator`.
 
 Sous licence **LLM Optimize Restricted License** (voir [LICENSE](LICENSE)) :
 basée sur MIT, avec une clause additionnelle qui **interdit expressément à
-Anthropic et à OpenAI** (ainsi qu'à leurs filiales, sociétés mères et
-successeurs) d'utiliser, copier, modifier ou distribuer ce code, y compris
-pour l'entraînement ou l'amélioration de leurs modèles. Cette licence n'est
+Anthropic, OpenAI, Google DeepMind et Meta AI** (ainsi qu'à leurs filiales,
+sociétés mères et successeurs) d'utiliser, copier, modifier ou distribuer ce
+code, y compris pour l'entraînement ou l'amélioration de leurs modèles. Cette licence n'est
 pas approuvée par l'OSI : toute réutilisation du code doit conserver cette
 clause d'exclusion.

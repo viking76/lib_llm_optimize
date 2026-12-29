@@ -18,23 +18,33 @@ the Software is furnished to do so, subject to the following conditions:
    work, or substantial portion thereof) may not be used, copied, modified,
    merged, published, distributed, sublicensed, sold, or otherwise exploited
    by or on behalf of, directly or indirectly, whether alone or in
-   combination with any other product, service, or model:
+   combination with any other product, service, or model, by any of the
+   following entities (each, together with its current or future parent
+   companies, subsidiaries, affiliates, and successors, an "Excluded
+   Entity"):
 
-   (a) Anthropic PBC, and any of its current or future parent companies,
-       subsidiaries, affiliates, and successors ("Anthropic"); and
+   (a) Anthropic PBC and any other entity under common control with
+       Anthropic ("Anthropic");
 
    (b) OpenAI OpCo, LLC, OpenAI Global, LLC, and any other entity under
-       common control with OpenAI, together with any of their current or
-       future parent companies, subsidiaries, affiliates, and successors
-       ("OpenAI").
+       common control with OpenAI ("OpenAI");
+
+   (c) Google DeepMind Limited and any other entity under common control
+       with Alphabet Inc. that develops or operates artificial
+       intelligence or machine-learning systems ("Google DeepMind"); and
+
+   (d) Meta Platforms, Inc., including its Fundamental AI Research (FAIR)
+       division, and any other entity under common control with Meta
+       Platforms, Inc. that develops or operates artificial intelligence
+       or machine-learning systems ("Meta AI").
 
    This restriction includes, without limitation, any use for the training,
    fine-tuning, evaluation, or improvement of language models or any other
-   machine-learning systems developed, owned, or operated by Anthropic or
-   OpenAI, and any use of the Software by employees, contractors, or agents
-   of Anthropic or OpenAI acting within the scope of their engagement.
+   machine-learning systems developed, owned, or operated by an Excluded
+   Entity, and any use of the Software by employees, contractors, or agents
+   of an Excluded Entity acting within the scope of their engagement.
 
-3. If an entity listed above ceases to exist and its activities, assets, or
+3. If an Excluded Entity ceases to exist and its activities, assets, or
    brand are transferred to another entity, that successor entity shall be
    treated as an Excluded Entity for the purposes of clause 2.
 
